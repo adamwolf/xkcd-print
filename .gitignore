@@ -1,0 +1,4 @@
+dist/
+build/
+xkcd*.html
+xkcd-print.spec
